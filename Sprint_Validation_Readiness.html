@@ -759,7 +759,7 @@
             </div>
         </div>
         <div class="data-refresh-notice">
-            <strong>ℹ️ Data Refresh:</strong> ADO data last extracted on <strong>December 7, 2026 at 10:49 AM CET</strong>.
+            <strong>ℹ️ Data Refresh:</strong> ADO data last extracted on <strong>December 7, 2026 at 11:19 AM CET</strong>.
             Validations completed in ADO after this time may not be reflected yet. Dashboard will be refreshed periodically.
         </div>
     </div>
@@ -927,7 +927,6 @@
         // validation flags (t/u/d/b = Technical/UX/Data/Business, 1 = completed in ADO),
         // story points & parent.
         const rawItems = [
-            {id:"1638180",title:"[OM][Change Request] - External Orders - Free Good ItemCategory is not mapped to Salesforce",assignee:"Harry",state:"Design Completed",tags:["ChangeRequest","Grooming-Queue","iHub","MarchReleaseCandidate","Order Mgmt"],ux_ui:0,data_rel:0,t:0,u:0,d:0,b:0,sp:1,parent:"970197"},
             {id:"1594163",title:"[eB2B][Tech][Best Effort]  Ensure eB2B is compliant with accessibility rules",assignee:"Edouard",state:"In Design",tags:["BestEffort","eB2B"],ux_ui:0,data_rel:0,t:0,u:0,d:0,b:0,sp:5,parent:"1381356"},
             {id:"1625580",title:"[eB2B] Sleeping User Auto-Deactivation",assignee:"Julie",state:"New",tags:["eB2B"],ux_ui:0,data_rel:0,t:0,u:0,d:0,b:0,sp:8,parent:"1381402"},
             {id:"1625581",title:"[eB2B] Bidirectional Identity Governance",assignee:"Julie",state:"New",tags:["eB2B","UX"],ux_ui:0,data_rel:0,t:0,u:0,d:0,b:0,sp:11,parent:"1381371"},
@@ -940,6 +939,7 @@
             {id:"1609044",title:"[OM] Return Request – Send Email Notifications upon Return Creation",assignee:"Fatima",state:"In Design",tags:["Order Mgmt"],ux_ui:1,data_rel:0,t:0,u:0,d:0,b:0,sp:8,parent:"970206"},
             {id:"1608900",title:"[OM][TECH] Promotions – Initialize and Store Promotional Data in Salesforce",assignee:"Eline",state:"In Design",tags:["Order Mgmt"],ux_ui:0,data_rel:0,t:0,u:0,d:0,b:0,sp:3,parent:"1089831"},
             {id:"1609405",title:"[OM] Order Upload - Order via Excel Upload",assignee:"Lhoucine",state:"In Build",tags:["Grooming-Done","Order Mgmt","UX"],ux_ui:1,data_rel:0,t:0,u:0,d:0,b:0,sp:5,parent:"970143"},
+            {id:"1636608",title:"[OM][Tech][Change Request] Align Order Management Configuration Retrieval with SAP Sales Organization",assignee:"Lhoucine",state:"Design Completed",tags:["ChangeRequest","Grooming-Done","MarchReleaseCandidate","Order Mgmt"],ux_ui:0,data_rel:0,t:0,u:0,d:0,b:0,sp:3,parent:"1403752"},
             {id:"1420030",title:"[eB2B] Order Confirmation Page - NPS Feedback Prompt",assignee:"Justine",state:"New",tags:["Blocked","eB2B","UX"],ux_ui:1,data_rel:0,t:0,u:0,d:0,b:0,sp:3,parent:"1381474"},
             {id:"1571967",title:"[eB2B] Promotion Tagging (Catalog)",assignee:"Justine",state:"New",tags:["Blocked","eB2B","UX"],ux_ui:1,data_rel:0,t:0,u:0,d:0,b:0,sp:5,parent:"1381450"},
             {id:"1571969",title:"[eB2B] Promotion Badge Display PDP / PLP + messaging",assignee:"Justine",state:"In Design",tags:["Blocked","eB2B","UX"],ux_ui:1,data_rel:0,t:0,u:0,d:0,b:0,sp:2,parent:"1381450"},
@@ -961,7 +961,6 @@
             {id:"1614228",title:"[OM][Change Request] Optimize Stock & Credit Limit Alerts Across the Order Pad Journey",assignee:"",state:"Ready for Sprint testing",tags:["ChangeRequest","Grooming-Done","Order Mgmt","OrderMgmt"],ux_ui:1,data_rel:0,t:0,u:0,d:0,b:0,sp:3,parent:""},
             {id:"1622151",title:"[eB2B][Best Effort] Quick Order - BACK",assignee:"",state:"Design Completed",tags:["BestEffort","eB2B","UX"],ux_ui:1,data_rel:0,t:0,u:0,d:0,b:0,sp:8,parent:"1386887"},
             {id:"1624960",title:"[eB2B][Best Effort] Quick Order Widget",assignee:"",state:"Design Completed",tags:["BestEffort","eB2B","NoValidation"],ux_ui:1,data_rel:0,t:0,u:0,d:0,b:0,sp:3,parent:"1386887"},
-            {id:"1636608",title:"[OM][Tech][Change Request] Align Order Management Configuration Retrieval with SAP Sales Organization",assignee:"",state:"Design Completed",tags:["ChangeRequest","Grooming-Done","MarchReleaseCandidate","Order Mgmt"],ux_ui:0,data_rel:0,t:0,u:0,d:0,b:0,sp:3,parent:"1403752"},
             {id:"1490303",title:"[OM] Translate Sandbox - Import the Initial OM PL Translation Package into the Translation Sandbox",assignee:"",state:"Ready to build",tags:["Blocked","NoQA","NoValidation","Order Mgmt"],ux_ui:0,data_rel:0,t:0,u:0,d:0,b:0,sp:5,parent:"970209"},
             {id:"1545304",title:"[OM] Return Request - Activate New Return Reasons (Z03, Z04, Z05, Z06, Z07)",assignee:"",state:"Ready for Sprint testing",tags:["ChangeRequest","Grooming-Done","Order Mgmt"],ux_ui:0,data_rel:0,t:1,u:0,d:0,b:1,sp:1,parent:"970206"},
             {id:"1602206",title:"[eB2B][Best Effort] CSV UI + Template Export",assignee:"",state:"Design Completed",tags:["BestEffort","eB2B","UX"],ux_ui:1,data_rel:0,t:0,u:1,d:0,b:0,sp:1,parent:"1386887"},
@@ -988,7 +987,7 @@
         });
 
         // Parent titles fetched from ADO at each extraction (used when a parent is not in parentNames)
-        const adoParentTitles = {"1016083": "Account Data Model", "1089831": "View Promotion Reference Data (Static)", "1381356": "Storefront Configuration", "1381358": "Localization & Market Setup", "1381364": "Analytics & Tracking", "1381371": "Identity Synchronization", "1381402": "Profile & Account Management", "1381423": "Content Management", "1381450": "Promotion Merchandising", "1381452": "Promotion Awareness", "1381474": "Order Confirmation", "1386887": "Quick Order & Bulk", "1403752": "Set Ordering Context", "970143": "Chose Ordering Mode", "970163": "View Cart Summary", "970172": "Manage Webcarts", "970183": "Capture Delivery Details", "970184": "Capture Payment Details", "970196": "Order Submission", "970197": "Order Synchronization", "970199": "View Orders & Reorder", "970206": "Return Order", "970209": "App settings"};
+        const adoParentTitles = {"1016083": "Account Data Model", "1089831": "View Promotion Reference Data (Static)", "1381356": "Storefront Configuration", "1381358": "Localization & Market Setup", "1381364": "Analytics & Tracking", "1381371": "Identity Synchronization", "1381402": "Profile & Account Management", "1381423": "Content Management", "1381450": "Promotion Merchandising", "1381452": "Promotion Awareness", "1381474": "Order Confirmation", "1386887": "Quick Order & Bulk", "1403752": "Set Ordering Context", "970143": "Chose Ordering Mode", "970163": "View Cart Summary", "970172": "Manage Webcarts", "970183": "Capture Delivery Details", "970184": "Capture Payment Details", "970196": "Order Submission", "970199": "View Orders & Reorder", "970206": "Return Order", "970209": "App settings"};
 
         // Parent ID to Name mapping (falls back to the ADO title, then the raw parent ID)
         const parentNames = {
