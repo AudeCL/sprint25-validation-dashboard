@@ -759,7 +759,7 @@
             </div>
         </div>
         <div class="data-refresh-notice">
-            <strong>ℹ️ Data Refresh:</strong> ADO data last extracted on <strong>December 9, 2026 at 6:05 PM CET</strong>.
+            <strong>ℹ️ Data Refresh:</strong> ADO data last extracted on <strong>December 9, 2026 at 6:51 PM CET</strong>.
             Validations completed in ADO after this time may not be reflected yet. Dashboard will be refreshed periodically.
         </div>
     </div>
@@ -934,6 +934,7 @@
             {id:"1650429",title:"[OM] Slovakia Localisation - Enable Order Management",assignee:"Luke",state:"Design Completed",tags:["Order Mgmt"],ux_ui:0,data_rel:0,t:0,u:0,d:0,b:0,sp:5,parent:"970209"},
             {id:"1610355",title:"[eB2B] Google Analytics (GA4 via GTM) - Implement Tagging Plan: Storefront Events & GTM Data Layer Mapping",assignee:"Aude",state:"Design Completed",tags:["eB2B","Grooming-Queue"],ux_ui:0,data_rel:0,t:1,u:0,d:0,b:1,sp:13,parent:"1381364"},
             {id:"1594163",title:"[eB2B][Tech][Best Effort]  Ensure eB2B is compliant with accessibility rules",assignee:"Edouard",state:"In Design",tags:["BestEffort","eB2B"],ux_ui:0,data_rel:0,t:0,u:0,d:0,b:0,sp:5,parent:"1381356"},
+            {id:"1650762",title:"[eB2B][Change Request] Exclude Free of Charge Billing Document Records on the eB2B Portal",assignee:"Julie",state:"In Design",tags:["BestEffort","ChangeRequest","eB2B"],ux_ui:0,data_rel:0,t:0,u:0,d:0,b:0,sp:2,parent:"1381489"},
             {id:"1625580",title:"[eB2B] Sleeping User Auto-Deactivation",assignee:"Julie",state:"New",tags:["eB2B"],ux_ui:0,data_rel:0,t:0,u:0,d:0,b:0,sp:8,parent:"1381402"},
             {id:"1625581",title:"[eB2B] Bidirectional Identity Governance",assignee:"Julie",state:"New",tags:["eB2B","UX"],ux_ui:0,data_rel:0,t:0,u:0,d:0,b:0,sp:11,parent:"1381371"},
             {id:"1625582",title:"[eB2B] SEO Optimization for Login Page",assignee:"Julie",state:"New",tags:["eB2B"],ux_ui:0,data_rel:0,t:0,u:0,d:0,b:0,sp:1,parent:"1381358"},
@@ -986,7 +987,7 @@
         });
 
         // Parent titles fetched from ADO at each extraction (used when a parent is not in parentNames)
-        const adoParentTitles = {"1381356": "Storefront Configuration", "1381358": "Localization & Market Setup", "1381364": "Analytics & Tracking", "1381371": "Identity Synchronization", "1381402": "Profile & Account Management", "1381423": "Content Management", "1381450": "Promotion Merchandising", "1381452": "Promotion Awareness", "1381474": "Order Confirmation", "1386887": "Quick Order & Bulk", "1403752": "Set Ordering Context", "970143": "Chose Ordering Mode", "970163": "View Cart Summary", "970183": "Capture Delivery Details", "970196": "Order Submission", "970199": "View Orders & Reorder", "970206": "Return Order", "970209": "App settings"};
+        const adoParentTitles = {"1381356": "Storefront Configuration", "1381358": "Localization & Market Setup", "1381364": "Analytics & Tracking", "1381371": "Identity Synchronization", "1381402": "Profile & Account Management", "1381423": "Content Management", "1381450": "Promotion Merchandising", "1381452": "Promotion Awareness", "1381474": "Order Confirmation", "1381489": "Order History & Billing", "1386887": "Quick Order & Bulk", "1403752": "Set Ordering Context", "970143": "Chose Ordering Mode", "970163": "View Cart Summary", "970183": "Capture Delivery Details", "970196": "Order Submission", "970199": "View Orders & Reorder", "970206": "Return Order", "970209": "App settings"};
 
         // Parent ID to Name mapping (falls back to the ADO title, then the raw parent ID)
         const parentNames = {
